@@ -1,23 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link rel="canonical" href="https://nikk272.github.io/sri-nikhilesh-borra/">
+    <link rel="alternate" type="text/markdown" href="llms.txt" title="LLM Context">
     <title>Sri Nikhilesh Borra | Program & Operations Management Professional</title>
 
     <meta name="description"
-        content="Bengaluru-based Program & Operations Manager driving 100% compliance for 6000+ participants. Google-certified Scrum Master specializing in PMO optimization.">
+        content="Bengaluru-based Program & Operations Manager driving 100% compliance for 6000+ participants. Google-certified Scrum Master specializing in PMO optimization and scalable execution.">
     <meta name="author" content="Sri Nikhilesh Borra">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="theme-color" content="#6366f1">
+    <meta name="theme-color" content="#070a11">
     <meta name="geo.region" content="IN-KA">
     <meta name="geo.placename" content="Bengaluru">
     <meta name="geo.position" content="12.9716;77.5946">
     <meta name="ICBM" content="12.9716, 77.5946">
 
+    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://nikk272.github.io/sri-nikhilesh-borra/">
     <meta property="og:title" content="Sri Nikhilesh Borra | Program & Operations Management Professional">
@@ -28,6 +30,7 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Sri Nikhilesh Borra Portfolio">
 
+    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://nikk272.github.io/sri-nikhilesh-borra/">
     <meta name="twitter:title" content="Sri Nikhilesh Borra | Program & Operations Management Professional">
@@ -36,13 +39,14 @@
     <meta name="twitter:image" content="https://nikk272.github.io/sri-nikhilesh-borra/assets/images/profile.jpg">
     <meta name="twitter:image:alt" content="Sri Nikhilesh Borra Portfolio">
 
+    <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Sri Nikhilesh Borra",
       "jobTitle": "Program & Operations Management Professional",
-      "description": "Google-certified Project Manager specializing in Agile delivery, operational governance, workflow optimization, and managing large-scale public and private sector initiatives with a 100% compliance record.",
+      "description": "Google-certified Project Manager specializing in Agile delivery, operational governance, workflow optimization, and managing large-scale initiatives with a 100% compliance record.",
       "url": "https://nikk272.github.io/sri-nikhilesh-borra/",
       "image": "https://nikk272.github.io/sri-nikhilesh-borra/assets/images/profile.jpg",
       "sameAs": [
@@ -88,7 +92,7 @@
         "Resource Optimization",
         "Workflow Management",
         "Data-Driven Decision Making",
-        "Strategic Planning"
+        "Hackathon Mentorship & Agile Coaching"
       ],
       "worksFor": {
         "@type": "Organization",
@@ -97,27 +101,7 @@
     }
     </script>
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Sri Nikhilesh Borra - Strategic Operations & Program Management",
-      "description": "Professional program management and operations services specializing in scalable execution, workflow optimization, and PMO governance.",
-      "url": "https://nikk272.github.io/sri-nikhilesh-borra/",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "addressCountry": "IN"
-      },
-      "priceRange": "Contact for details",
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      }
-    }
-    </script>
-
+    <!-- Favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="shortcut icon" href="/favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
@@ -125,692 +109,1086 @@
     <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
     <link rel="manifest" href="assets/favicon/site.webmanifest">
 
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
+    <!-- Fonts: Plus Jakarta Sans (Headers), Inter (Body), JetBrains Mono (Telemetry/Metrics) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Updated Font Embed with Lora & Poppins -->
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
+    <!-- AOS Animation Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="preload" as="image" href="assets/images/profile.jpg">
-
-    <style>
-        /* Typography Overrides */
-        h1, h2, h3, h4, .logo-text, .section-title, .hero-title {
-            font-family: 'Lora', serif;
-        }
-
-        /* Subtle Tactile Noise Overlay */
-        .noise-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            pointer-events: none; /* Allows clicking through the noise */
-            z-index: 9999;
-            opacity: 0.035; /* Just enough to feel real, not distracting */
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Noise overlay added here -->
-    <div class="noise-overlay"></div>
+    <!-- Operational Telemetry Status Bar -->
+    <div class="telemetry-ticker">
+        <div class="container">
+            <div class="telemetry-inner">
+                <div class="telemetry-items">
+                    <span class="telemetry-item">
+                        <span class="telemetry-dot"></span>
+                        <span>PMO CADENCE: <strong class="telemetry-highlight">ACTIVE</strong></span>
+                    </span>
+                    <span class="telemetry-item">
+                        <i class="fas fa-shield-alt text-muted"></i>
+                        <span>COMPLIANCE: <strong class="telemetry-highlight">100% VERIFIED</strong></span>
+                    </span>
+                    <span class="telemetry-item">
+                        <i class="fas fa-users text-muted"></i>
+                        <span>SCALE IMPACT: <strong class="telemetry-highlight">6,000+ PARTICIPANTS</strong></span>
+                    </span>
+                </div>
+                <div class="telemetry-item">
+                    <i class="fas fa-map-marker-alt text-muted"></i>
+                    <span>LOCATION: <strong>BENGALURU, IN</strong></span>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Executive Navigation Bar -->
     <nav class="navbar" id="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <a href="#home" class="logo">
-                    <span class="logo-text">SNB</span>
+                <a href="#home" class="logo" aria-label="Sri Nikhilesh Borra Home">
+                    <!-- <div class="logo-badge">SNB</div> -->
+                    <div class="logo-meta">
+                        <span class="logo-name">Sri Nikhilesh Borra</span>
+                        <span class="logo-role">Operations & Program Management</span>
+                    </div>
                 </a>
+
                 <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#case-studies" class="nav-link">Projects</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#home" class="nav-link">Overview</a></li>
+                    <li><a href="#about" class="nav-link">Telemetry</a></li>
+                    <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+                    <li><a href="#experience" class="nav-link">Roadmap</a></li>
+                    <li><a href="#skills" class="nav-link">Capability Matrix</a></li>
+                    <li><a href="#certifications" class="nav-link">Credentials</a></li>
                     <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#contact" class="btn btn-primary nav-cta">Contact</a></li>
                 </ul>
-                <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
+
+                <div class="nav-actions">
+                    <!-- Dark/Light Theme Switcher -->
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme" title="Toggle Theme">
+                        <i class="fas fa-sun" id="themeIcon"></i>
+                    </button>
+
+                    <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+                        <i class="fas fa-paper-plane"></i> Contact
+                    </a>
+
+                    <button class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
             </div>
         </div>
     </nav>
+
     <main>
+        <!-- Hero: Operations Command Center -->
         <section class="hero" id="home">
-            <div class="hero-overlay"></div>
-            <div class="hero-content">
-                <div class="container">
-                    <div class="hero-grid">
-                        <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
-                            <div class="hero-header">
-                                <div class="name-role-wrapper">
-                                    <h1 class="hero-title">
-                                        <span class="gradient-text">Sri Nikhilesh Borra</span>
-                                    </h1>
-                                    <div class="current-position" data-aos="fade-up" data-aos-delay="100">
-                                        <i class="fas fa-briefcase"></i> Assistant Manager - Operations at Edubridge
-                                    </div>
-                                </div>
-                                <h2 class="hero-subtitle rotating-text" id="rotatingText" data-aos="fade-up" data-aos-delay="200">Program & Operations Management</h2>
+            <div class="hero-bg-glow"></div>
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content" data-aos="fade-right">
+                        <div class="hero-badge-strip">
+                            <span class="badge-tag primary">
+                                <i class="fas fa-certificate"></i> Google Certified PM
+                            </span>
+                            <span class="badge-tag emerald">
+                                <i class="fas fa-tasks"></i> IBM Scrum Master
+                            </span>
+                            <span class="badge-tag">
+                                <i class="fas fa-building"></i> Assistant Manager - Operations
+                            </span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Engineering <span class="gradient-text">Operations</span> & Large-Scale <span class="gradient-text">Delivery</span>
+                        </h1>
+
+                        <div class="hero-role-rotator">
+                            <span class="rotator-prefix">Active Cadence //</span>
+                            <span class="rotator-text" id="rotatingText">Program & Operations Management</span>
+                        </div>
+
+                        <p class="hero-statement">
+                            I build the operational engines behind large-scale programs. Over the past few years, I've managed end-to-end execution for <strong>6,000+ participants</strong>. I take complex compliance requirements, messy stakeholder workflows, and tight deadlines, and turn them into streamlined, scalable systems that actually work.
+                        </p>
+
+                        <!-- Quick KPI Telemetry Bar -->
+                        <div class="hero-quick-kpi">
+                            <div class="kpi-stat">
+                                <span class="kpi-value">6,000<span class="unit">+</span></span>
+                                <span class="kpi-label">Participants Impacted</span>
                             </div>
-                            <p class="hero-description" style="font-size: 1.2rem; color: var(--text-primary); font-weight: 500;">
-                                I build the operational engines behind large-scale programs.
-                            </p>
-                            <p class="hero-tagline">
-                                Over the past few years, I've managed end-to-end execution for 6000+ participants. I take complex compliance requirements, messy stakeholder workflows, and tight deadlines, and turn them into streamlined, scalable systems that actually work.
-                            </p>
-                            <div class="hero-buttons">
-                                <a href="#case-studies" class="btn btn-primary">
-                                    <i class="fas fa-briefcase"></i> View Case Studies
-                                </a>
-                                <a href="assets/Sri_Nikhilesh_Borra_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <i class="fas fa-download"></i> Resume
-                                </a>
+                            <div class="kpi-stat">
+                                <span class="kpi-value">100<span class="unit">%</span></span>
+                                <span class="kpi-label">Compliance Adherence</span>
+                            </div>
+                            <div class="kpi-stat">
+                                <span class="kpi-value">-20<span class="unit">%</span></span>
+                                <span class="kpi-label">Operational Cost Drop</span>
                             </div>
                         </div>
-                        <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
-                            <div class="image-wrapper">
+
+                        <div class="hero-actions">
+                            <a href="#case-studies" class="btn btn-primary">
+                                <i class="fas fa-layer-group"></i> Review Case Studies
+                            </a>
+                            <a href="assets/Sri_Nikhilesh_Borra_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                <i class="fas fa-file-pdf"></i> Executive Dossier (Resume PDF)
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <i class="fas fa-envelope"></i> Initiate Consultation
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Executive Portrait HUD -->
+                    <div class="hero-visual" data-aos="fade-left">
+                        <div class="hero-visual-card">
+                            <div class="hud-corner tl"></div>
+                            <div class="hud-corner tr"></div>
+                            <div class="hud-corner bl"></div>
+                            <div class="hud-corner br"></div>
+
+                            <div class="hud-header">
+                                <span>TERMINAL // DOSSIER-272</span>
+                                <span class="hud-status-badge">
+                                    <span class="telemetry-dot"></span> ACTIVE GOVERNANCE
+                                </span>
+                            </div>
+
+                            <div class="portrait-container">
                                 <picture>
                                     <source srcset="assets/images/profile.webp" type="image/webp">
-                                    <img src="assets/images/profile.jpg" alt="Sri Nikhilesh Borra" width="400" height="400" fetchpriority="high" decoding="async">
+                                    <img src="assets/images/profile.jpg" alt="Sri Nikhilesh Borra - Program & Operations Manager" class="portrait-img" width="480" height="520" fetchpriority="high">
                                 </picture>
+                                <div class="portrait-gradient-overlay"></div>
+
+                                <!-- Floating PM Micro-Chips -->
+                                <div class="floating-chip chip-top">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Zero Audit Compliance Defects</span>
+                                </div>
+                            </div>
+
+                            <div class="hud-footer">
+                                <div class="hud-current-role">
+                                    <strong>Edubridge Learning</strong> • Ops Hub
+                                </div>
+                                <div class="hud-location">
+                                    <i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-            <div class="scroll-indicator">
-                <a href="#about">
-                    <i class="fas fa-chevron-down"></i>
-                    <span>Scroll to explore</span>
-                </a>
-            </div>
         </section>
 
+        <!-- About & Operational Telemetry Grid -->
         <section class="about" id="about">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">About Me</h2>
-                    <p class="section-subtitle">Dedicated professional with extensive experience in operational excellence, PMO coordination, and delivery governance</p>
+                    <span class="section-pretitle"><i class="fas fa-tachometer-alt"></i> Operational Telemetry & Scorecard</span>
+                    <h2 class="section-title">Bridging Strategic Vision & Daily Frictionless Execution</h2>
+                    <p class="section-subtitle">Dedicated professional with deep experience in PMO coordination, regulatory compliance audits, and high-velocity delivery governance.</p>
                 </div>
 
-                <div class="about-content">
-                    <div class="about-text" data-aos="fade-right">
-                        <h3>Hi, I'm Sri Nikhilesh.</h3>
-                        <p>
-                            I am a certified Google Project Manager, but at my core, I'm a systems thinker. I've spent my career in the trenches of government-funded program delivery, workforce development, and high-volume operations. 
+                <div class="about-grid">
+                    <div class="about-narrative" data-aos="fade-right">
+                        <p class="lead-text">
+                            "I don't just track deliverables; I build the environments and systems where teams can reliably deliver them."
                         </p>
                         <p>
-                            Whether I'm architecting an execution workflow from scratch for a cohort of 1,000 participants, or untangling a decentralized tracking system to stop attrition, my goal is always the same: bridge the gap between big-picture strategy and daily, frictionless execution. I don't just track deliverables; I build the environments where teams can actually deliver them.
+                            I am a certified Google Project Manager, but at my core, I'm a systems thinker. I've spent my career in the trenches of government-funded program delivery, workforce development, and high-volume operations.
                         </p>
+                        <p>
+                            Whether I'm architecting an execution workflow from scratch for a cohort of 1,000 participants, or untangling a decentralized tracking system to stop attrition, my goal is always the same: bridge the gap between big-picture strategy and daily, frictionless execution.
+                        </p>
+
+                        <!-- Operating Principles -->
+                        <div class="operating-principles">
+                            <div class="principle-item">
+                                <div class="principle-icon"><i class="fas fa-sitemap"></i></div>
+                                <div class="principle-content">
+                                    <h4>Systems Over Friction</h4>
+                                    <p>Engineered execution pipelines that eliminate administrative lag and bottlenecks before they impact delivery timelines.</p>
+                                </div>
+                            </div>
+                            <div class="principle-item">
+                                <div class="principle-icon"><i class="fas fa-shield-virus"></i></div>
+                                <div class="principle-content">
+                                    <h4>Uncompromising Compliance</h4>
+                                    <p>100% adherence to audits and regulatory requirements through systemic validation checks embedded in daily operations.</p>
+                                </div>
+                            </div>
+                            <div class="principle-item">
+                                <div class="principle-icon"><i class="fas fa-chart-pie"></i></div>
+                                <div class="principle-content">
+                                    <h4>Data Telemetry & Visibility</h4>
+                                    <p>Centralized MIS reporting that transforms raw status reports into actionable decision-making dashboards.</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="achievements-grid">
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="100">
-                            <div class="achievement-icon">
-                                <i class="fas fa-users"></i>
+                    <!-- 6-Metric Telemetry Scorecard -->
+                    <div class="telemetry-grid achievements-grid" data-aos="fade-left">
+                        <div class="metric-card highlight">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-users"></i></div>
+                                <span class="metric-badge">Cohort Scale</span>
                             </div>
-                            <div class="achievement-content" aria-label="Over 6000 Participants Impacted">
-                                <h3 class="counter" data-target="6000" aria-hidden="true">0</h3>
-                                <span class="plus" aria-hidden="true">+</span>
-                                <p aria-hidden="true">Participants Impacted</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="6000">0</span>
+                                <span class="metric-suffix">+</span>
                             </div>
+                            <h3 class="metric-title">Participants Impacted</h3>
+                            <p class="metric-desc">End-to-end execution across high-volume workforce and institutional programs.</p>
                         </div>
 
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="200">
-                            <div class="achievement-icon">
-                                <i class="fas fa-chart-line"></i>
+                        <div class="metric-card highlight">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-clipboard-check"></i></div>
+                                <span class="metric-badge">Governance</span>
                             </div>
-                            <div class="achievement-content" aria-label="20 Percent Cost Reduction">
-                                <h3 class="counter" data-target="20" aria-hidden="true">0</h3>
-                                <span class="percent" aria-hidden="true">%</span>
-                                <p aria-hidden="true">Operational Cost Reduction</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="100">0</span>
+                                <span class="metric-suffix">%</span>
                             </div>
+                            <h3 class="metric-title">Compliance Adherence</h3>
+                            <p class="metric-desc">Flawless audit record across public, corporate, and regulatory inspection gates.</p>
                         </div>
 
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="300">
-                            <div class="achievement-icon">
-                                <i class="fas fa-check-circle"></i>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-funnel-dollar"></i></div>
+                                <span class="metric-badge">Efficiency</span>
                             </div>
-                            <div class="achievement-content" aria-label="100 Percent Compliance Adherence">
-                                <h3 class="counter" data-target="100" aria-hidden="true">0</h3>
-                                <span class="percent" aria-hidden="true">%</span>
-                                <p aria-hidden="true">Compliance Adherence</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="20">0</span>
+                                <span class="metric-suffix">%</span>
                             </div>
+                            <h3 class="metric-title">Cost Reduction</h3>
+                            <p class="metric-desc">Reduced administrative & operational spend via vendor alignment and workflow efficiency.</p>
                         </div>
 
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="400">
-                            <div class="achievement-icon">
-                                <i class="fas fa-tools"></i>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-network-wired"></i></div>
+                                <span class="metric-badge">Consolidation</span>
                             </div>
-                            <div class="achievement-content" aria-label="Over 30 Tracking Systems Streamlined">
-                                <h3 class="counter" data-target="30" aria-hidden="true">0</h3>
-                                <span class="plus" aria-hidden="true">+</span>
-                                <p aria-hidden="true">Tracking Systems Streamlined</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="30">0</span>
+                                <span class="metric-suffix">+</span>
                             </div>
+                            <h3 class="metric-title">Tracking Systems Centralized</h3>
+                            <p class="metric-desc">Eliminated fragmented spreadsheets into unified, real-time MIS operational reporting.</p>
                         </div>
 
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="500">
-                            <div class="achievement-icon">
-                                <i class="fas fa-project-diagram"></i>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-tasks"></i></div>
+                                <span class="metric-badge">Velocity</span>
                             </div>
-                            <div class="achievement-content" aria-label="Over 100 Initiatives Executed">
-                                <h3 class="counter" data-target="100" aria-hidden="true">0</h3>
-                                <span class="plus" aria-hidden="true">+</span>
-                                <p aria-hidden="true">Initiatives Executed</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="100">0</span>
+                                <span class="metric-suffix">+</span>
                             </div>
+                            <h3 class="metric-title">Initiatives Executed</h3>
+                            <p class="metric-desc">Multi-tier program milestones delivered with rigorous schedule and SLA adherence.</p>
                         </div>
 
-                        <div class="achievement-card" data-aos="fade-up" data-aos-delay="600">
-                            <div class="achievement-icon">
-                                <i class="fas fa-briefcase"></i>
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <div class="metric-icon-wrap"><i class="fas fa-award"></i></div>
+                                <span class="metric-badge">Track Record</span>
                             </div>
-                            <div class="achievement-content" aria-label="Over 3 Years Strategic Execution">
-                                <h3 class="counter" data-target="3" aria-hidden="true">0</h3>
-                                <span class="plus" aria-hidden="true">+</span>
-                                <p aria-hidden="true">Years Strategic Execution</p>
+                            <div class="metric-number-wrap">
+                                <span class="metric-counter counter" data-target="3">0</span>
+                                <span class="metric-suffix">+</span>
                             </div>
+                            <h3 class="metric-title">Years Strategic Execution</h3>
+                            <p class="metric-desc">Continuous leadership managing operations, cross-functional teams, and PMO initiatives.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Strategic Case Studies & Operational Dossiers -->
         <section class="case-studies" id="case-studies">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Strategic Operations & Execution Highlights</h2>
-                    <p class="section-subtitle">Real-world examples of driving operational scalability, delivery governance, and process optimization</p>
+                    <span class="section-pretitle"><i class="fas fa-project-diagram"></i> Operational Playbooks & Incident Dossiers</span>
+                    <h2 class="section-title">Strategic Execution Highlights</h2>
+                    <p class="section-subtitle">Real-world breakdowns of solving critical constraints, scaling pipelines, and delivering zero-defect operational governance.</p>
+                </div>
+
+                <!-- Case Study Filter Tabs -->
+                <div class="case-study-filters" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">All Playbooks</button>
+                    <button class="filter-btn" data-filter="rapid">Rapid Turnaround</button>
+                    <button class="filter-btn" data-filter="scale">High-Volume Scale</button>
+                    <button class="filter-btn" data-filter="governance">PMO & Governance</button>
                 </div>
 
                 <div class="case-studies-grid">
-                    <div class="case-study-card" data-aos="fade-up" data-aos-delay="100">
-                        <div class="case-study-content">
-                            <h3>Rapid Program Onboarding & Execution</h3>
-                            <div class="case-study-details">
-                                <div class="detail-block challenge">
-                                    <h4><i class="fas fa-exclamation-circle"></i> The Reality</h4>
-                                    <p>We had exactly 15 days to onboard a massive participant group. There was no existing pipeline—just a stringent operational deadline and a zero-margin for error regarding regulatory compliance.</p>
+                    <!-- Case Study 1 -->
+                    <div class="dossier-card" data-category="rapid" data-aos="fade-up" data-aos-delay="100">
+                        <div>
+                            <div class="dossier-header">
+                                <span class="dossier-tag">RAPID MOBILIZATION // WORKFORCE SCALE</span>
+                                <span class="dossier-sla-badge"><i class="fas fa-stopwatch"></i> 15-DAY SLA MET</span>
+                            </div>
+                            <h3 class="dossier-title">Rapid Program Onboarding & Execution</h3>
+                            <div class="dossier-blocks">
+                                <div class="dossier-block challenge">
+                                    <div class="dossier-block-header"><i class="fas fa-exclamation-triangle"></i> The Operational Reality</div>
+                                    <p>We had exactly 15 days to onboard a massive participant cohort. There was no existing pipeline—just a stringent operational deadline and a zero-margin for error regarding regulatory compliance.</p>
                                 </div>
-                                <div class="detail-block action">
-                                    <h4><i class="fas fa-running"></i> The System</h4>
+                                <div class="dossier-block action">
+                                    <div class="dossier-block-header"><i class="fas fa-cogs"></i> The System Architecture</div>
                                     <p>I architected a rapid-response workflow. By streamlining cross-functional resource allocation and heavily optimizing our peer-referral loop, we accelerated candidate acquisition without breaking compliance protocols.</p>
                                 </div>
-                                <div class="detail-block result">
-                                    <h4><i class="fas fa-trophy"></i> The Outcome</h4>
+                                <div class="dossier-block outcome">
+                                    <div class="dossier-block-header"><i class="fas fa-check-circle"></i> The Quantified Outcome</div>
                                     <p>Program delivery initiated on time. More importantly, we maintained <strong>100% adherence to compliance audits</strong> despite the accelerated timeline.</p>
                                 </div>
                             </div>
                         </div>
-                    </div>
-
-                    <div class="case-study-card" data-aos="fade-up" data-aos-delay="200">
-                        <div class="case-study-content">
-                            <h3>Strategic Operations for Institutional Interventions</h3>
-                            <div class="case-study-details">
-                                <div class="detail-block challenge">
-                                    <h4><i class="fas fa-exclamation-circle"></i> The Reality</h4>
-                                    <p>We had a critical 3-day turnaround to architect and deploy end-to-end operational workflows and facility coordination before the inaugural program launch.</p>
-                                </div>
-                                <div class="detail-block action">
-                                    <h4><i class="fas fa-running"></i> The System</h4>
-                                    <p>I stripped down the procurement and logistics workflows to their bare essentials, using Agile execution principles to manage vendors and coordinate resources without the typical bureaucratic lag.</p>
-                                </div>
-                                <div class="detail-block result">
-                                    <h4><i class="fas fa-trophy"></i> The Outcome</h4>
-                                    <p>Launched the intervention for the cohort with <strong>0% operational delivery delays</strong> and established scalable SOPs for the rest of the year.</p>
-                                </div>
-                            </div>
+                        <div class="phase-pipeline">
+                            <span class="pipeline-step"><span class="step-num">1</span> Intake Diagnosis</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">2</span> Rapid Referral Sprints</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">3</span> 100% Audit Pass</span>
                         </div>
                     </div>
 
-                    <div class="case-study-card" data-aos="fade-up" data-aos-delay="300">
-                        <div class="case-study-content">
-                            <h3>High-Volume Compliance & Screening Operations</h3>
-                            <div class="case-study-details">
-                                <div class="detail-block challenge">
-                                    <h4><i class="fas fa-exclamation-circle"></i> The Reality</h4>
-                                    <p>We were buried in volume: 40,000+ applications needed compliance validation and screening to filter down to a final operational cohort of just 1,000 participants.</p>
+                    <!-- Case Study 2 -->
+                    <div class="dossier-card" data-category="scale" data-aos="fade-up" data-aos-delay="200">
+                        <div>
+                            <div class="dossier-header">
+                                <span class="dossier-tag">HIGH-THROUGHPUT PIPELINE // TRIAGE</span>
+                                <span class="dossier-sla-badge"><i class="fas fa-bolt"></i> 97% SEATS ALLOCATED</span>
+                            </div>
+                            <h3 class="dossier-title">High-Volume Compliance & Screening Operations</h3>
+                            <div class="dossier-blocks">
+                                <div class="dossier-block challenge">
+                                    <div class="dossier-block-header"><i class="fas fa-exclamation-triangle"></i> The Operational Reality</div>
+                                    <p>We were buried in volume: 40,000+ applications needed compliance validation and multi-gate screening to filter down to a final operational cohort of just 1,000 participants.</p>
                                 </div>
-                                <div class="detail-block action">
-                                    <h4><i class="fas fa-running"></i> The System</h4>
+                                <div class="dossier-block action">
+                                    <div class="dossier-block-header"><i class="fas fa-cogs"></i> The System Architecture</div>
                                     <p>I built a structured, high-throughput screening pipeline. By leaning on data-driven tracking methodologies and aligning cross-functional teams, we systematically cleared the backlog.</p>
                                 </div>
-                                <div class="detail-block result">
-                                    <h4><i class="fas fa-trophy"></i> The Outcome</h4>
+                                <div class="dossier-block outcome">
+                                    <div class="dossier-block-header"><i class="fas fa-check-circle"></i> The Quantified Outcome</div>
                                     <p>Secured <strong>97% of the total target cohort allocation</strong> ahead of the deadline, with absolute zero compromises on required documentation.</p>
                                 </div>
                             </div>
                         </div>
+                        <div class="phase-pipeline">
+                            <span class="pipeline-step"><span class="step-num">1</span> 40k Data Ingestion</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">2</span> Multi-Gate Triage</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">3</span> On-Time Allocation</span>
+                        </div>
                     </div>
 
-                    <div class="case-study-card" data-aos="fade-up" data-aos-delay="400">
-                        <div class="case-study-content">
-                            <h3>Workflow Optimization & Delivery Governance</h3>
-                            <div class="case-study-details">
-                                <div class="detail-block challenge">
-                                    <h4><i class="fas fa-exclamation-circle"></i> The Reality</h4>
-                                    <p>Fragmented tracking systems were causing blind spots, directly leading to execution bottlenecks and, ultimately, unnecessary participant attrition.</p>
+                    <!-- Case Study 3 -->
+                    <div class="dossier-card" data-category="rapid" data-aos="fade-up" data-aos-delay="300">
+                        <div>
+                            <div class="dossier-header">
+                                <span class="dossier-tag">LOGISTICS INTERVENTION // CRISIS SLA</span>
+                                <span class="dossier-sla-badge"><i class="fas fa-calendar-check"></i> 0% DELIVERY DELAYS</span>
+                            </div>
+                            <h3 class="dossier-title">Strategic Operations for Institutional Interventions</h3>
+                            <div class="dossier-blocks">
+                                <div class="dossier-block challenge">
+                                    <div class="dossier-block-header"><i class="fas fa-exclamation-triangle"></i> The Operational Reality</div>
+                                    <p>We had a critical 3-day turnaround to architect and deploy end-to-end operational workflows, facility coordination, and resource logistics before inaugural program launch.</p>
                                 </div>
-                                <div class="detail-block action">
-                                    <h4><i class="fas fa-running"></i> The System</h4>
-                                    <p>I centralized the chaos. I rolled out comprehensive MIS reporting, daily tracking dashboards, and strict follow-up protocols to catch escalations before they became crises.</p>
+                                <div class="dossier-block action">
+                                    <div class="dossier-block-header"><i class="fas fa-cogs"></i> The System Architecture</div>
+                                    <p>I stripped down procurement and logistics workflows to bare essentials, applying Agile execution principles to manage vendors and coordinate resources without typical bureaucratic lag.</p>
                                 </div>
-                                <div class="detail-block result">
-                                    <h4><i class="fas fa-trophy"></i> The Outcome</h4>
-                                    <p>Delivered a <strong>quantifiable increase in participant retention and completion rates</strong> by simply giving the team clear, actionable visibility into their operations.</p>
+                                <div class="dossier-block outcome">
+                                    <div class="dossier-block-header"><i class="fas fa-check-circle"></i> The Quantified Outcome</div>
+                                    <p>Launched the intervention for the cohort with <strong>0% operational delivery delays</strong> and established scalable standard operating procedures (SOPs) for the rest of the year.</p>
                                 </div>
                             </div>
+                        </div>
+                        <div class="phase-pipeline">
+                            <span class="pipeline-step"><span class="step-num">1</span> 72-Hour Sprint</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">2</span> Agile Procurement</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">3</span> Standardized SOPs</span>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 4 -->
+                    <div class="dossier-card" data-category="governance" data-aos="fade-up" data-aos-delay="400">
+                        <div>
+                            <div class="dossier-header">
+                                <span class="dossier-tag">GOVERNANCE & TELEMETRY // PMO OVERHAUL</span>
+                                <span class="dossier-sla-badge"><i class="fas fa-chart-line"></i> RETENTION SURGE</span>
+                            </div>
+                            <h3 class="dossier-title">Workflow Optimization & Delivery Governance</h3>
+                            <div class="dossier-blocks">
+                                <div class="dossier-block challenge">
+                                    <div class="dossier-block-header"><i class="fas fa-exclamation-triangle"></i> The Operational Reality</div>
+                                    <p>Fragmented tracking systems were causing blind spots, directly leading to execution bottlenecks, communication gaps, and unnecessary participant attrition.</p>
+                                </div>
+                                <div class="dossier-block action">
+                                    <div class="dossier-block-header"><i class="fas fa-cogs"></i> The System Architecture</div>
+                                    <p>I centralized the chaos. I rolled out comprehensive MIS reporting, daily tracking dashboards, and strict follow-up protocols to catch escalations before they became crises.</p>
+                                </div>
+                                <div class="dossier-block outcome">
+                                    <div class="dossier-block-header"><i class="fas fa-check-circle"></i> The Quantified Outcome</div>
+                                    <p>Delivered a <strong>quantifiable increase in participant retention and completion rates</strong> by providing cross-functional leadership with actionable operational visibility.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phase-pipeline">
+                            <span class="pipeline-step"><span class="step-num">1</span> Centralized MIS</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">2</span> Daily Telemetry</span>
+                            <span class="pipeline-arrow">→</span>
+                            <span class="pipeline-step"><span class="step-num">3</span> Attrition Halted</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Operational Delivery Roadmap (Experience) -->
         <section class="experience" id="experience">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Professional Experience</h2>
-                    <p class="section-subtitle">A record of managing operations, streamlining processes, and executing large-scale programs</p>
+                    <span class="section-pretitle"><i class="fas fa-history"></i> Program Delivery History</span>
+                    <h2 class="section-title">Operational Career Roadmap</h2>
+                    <p class="section-subtitle">A proven progression of managing operations, governing compliance, and steering multi-stakeholder programs.</p>
                 </div>
 
-                <div class="timeline">
-                  <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Assistant Manager - Operations</h3>
-                                    <h4>Edubridge Learning</h4>
+                <div class="roadmap">
+                    <div class="roadmap-line"></div>
+
+                    <!-- Role 1: Edubridge -->
+                    <div class="roadmap-item current" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Assistant Manager - Operations</h3>
+                                    <div class="roadmap-company">Edubridge Learning</div>
                                 </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> April 2026 – Present</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bengaluru</span>
-                                </div>
-                            </div>
-                            <ul class="timeline-details">
-                                <li>Manage end-to-end operational execution for workforce development and institutional intervention programs, ensuring seamless delivery across multiple initiatives.</li>
-                                <li>Oversee program schedules, operational workflows, resource allocation, and stakeholder coordination to maintain delivery consistency, efficiency, and minimal escalations.</li>
-                                <li>Ensure adherence to SOPs, compliance standards, and audit requirements through accurate documentation, validation, MIS reporting, and operational tracking processes.</li>
-                                <li>Coordinate cross-functionally with Program Managers, trainers, reporting teams, and operational stakeholders to align execution timelines and delivery standards.</li>
-                                <li>Identify process bottlenecks and implement workflow optimization initiatives to improve reporting accuracy, operational efficiency, compliance adherence, and service quality.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Operations Project Manager</h3>
-                                    <h4>Rooman Technologies</h4>
-                                </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> April 2025 – April 2026</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bengaluru</span>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill active"><i class="fas fa-sync-alt fa-spin"></i> Active Cadence</span>
+                                    <span><i class="fas fa-calendar-alt"></i> April 2026 – Present</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
                                 </div>
                             </div>
-                            <ul class="timeline-details">
-                                <li>Led end-to-end execution of large-scale government-funded workforce development programs across multiple locations, managing operations impacting 4,500+ participants.</li>
-                                <li>Managed complete project lifecycle activities including planning, execution, progress tracking, reporting, compliance adherence, and operational governance across regional programs.</li>
-                                <li>Oversaw onboarding, lifecycle coordination, and operational management for 900+ participants, ensuring seamless execution and process compliance.</li>
-                                <li>Improved operational efficiency through workforce planning, scheduling optimization, stakeholder coordination, and cross-functional resource allocation.</li>
-                                <li>Conducted internal audits, operational reviews, and team training initiatives to strengthen compliance standards, reporting accuracy, and process consistency.</li>
-                                <li>Streamlined reporting, documentation, and workflow tracking using CRM, ERP systems, and advanced Excel-based operational dashboards while resolving operational escalations.</li>
-                                <li>Supported successful execution of corporate-sponsored programs through cross-functional coordination and compliance management.</li>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>End-to-End Operational Execution:</strong> Manage end-to-end operational execution for workforce development and institutional intervention programs, ensuring seamless delivery across concurrent initiatives.</li>
+                                <li><strong>Schedules & Resource Levelling:</strong> Oversee program schedules, operational workflows, resource allocation, and stakeholder coordination to maintain delivery consistency, efficiency, and minimal escalations.</li>
+                                <li><strong>Governance & Audit Assurance:</strong> Ensure strict adherence to SOPs, compliance standards, and audit requirements through accurate documentation, validation, MIS reporting, and operational tracking processes.</li>
+                                <li><strong>Cross-Functional Leadership:</strong> Coordinate cross-functionally with Program Managers, trainers, reporting teams, and operational stakeholders to align execution timelines and delivery standards.</li>
+                                <li><strong>Process Engineering:</strong> Identify process bottlenecks and implement workflow optimization initiatives to improve reporting accuracy, operational efficiency, compliance adherence, and service quality.</li>
                             </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Program Governance</span>
+                                    <span class="tech-tag">MIS Reporting</span>
+                                    <span class="tech-tag">SOP Architecture</span>
+                                    <span class="tech-tag">Resource Levelling</span>
+                                    <span class="tech-tag">Agile Delivery</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-check-double"></i> 100% Audit Compliance</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Operations & Customer Journey Coordinator/Consultant</h3>
-                                    <h4>The Smart Owl Academy (SOWL Academy)</h4>
+                    <!-- Role 2: HackFinX 2026 Mentorship -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node" style="border-color: var(--accent-cyan); box-shadow: 0 0 16px rgba(56, 189, 248, 0.4);"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Hackathon Mentor & Technical Advisor</h3>
+                                    <div class="roadmap-company">HackFinX 2026 • Cambridge Institute of Technology North Campus (CITNC)</div>
                                 </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> August 2024 – April 2025</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bengaluru</span>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill" style="background: rgba(56, 189, 248, 0.12); border: 1px solid var(--accent-cyan); color: var(--accent-cyan);"><i class="fas fa-hands-helping"></i> Mentorship & Advisory</span>
+                                    <span><i class="fas fa-calendar-alt"></i> 2026</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
                                 </div>
                             </div>
-                            <ul class="timeline-details">
-                                <li>Coordinated end-to-end operational workflows, stakeholder communication, and customer journey activities to support seamless execution of programs and organizational initiatives.</li>
-                                <li>Oversaw administrative operations including vendor management, procurement coordination, and facility operations using ERP and CRM platforms.</li>
-                                <li>Analyzed operational and performance data to generate actionable insights, streamline reporting processes, and support data-driven decision-making.</li>
-                                <li>Collaborated cross-functionally with academic, operational, and administrative teams to improve workflow efficiency, execution consistency, and participant experience.</li>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Agile Sprint Mentorship:</strong> Guided multi-disciplinary student developer cohorts throughout a 24-hour national hackathon sprint, advising on MVP scoping, backlog grooming, and fast-paced milestone execution.</li>
+                                <li><strong>Industry 5.0 Track Guidance:</strong> Mentored participants across core hackathon themes, including Human-AI Collaboration, Sustainable Tech, Smart Manufacturing, and Industrial Cybersecurity, ensuring practical alignment between theoretical innovation and operational feasibility.</li>
+                                <li><strong>Architecture & Feasibility Reviews:</strong> Conducted system architecture and workflow assessments to help teams resolve technical bottlenecks, validate user journey feasibility, and optimize demo readiness.</li>
+                                <li><strong>Pitch & Presentation Coaching:</strong> Coached finalist teams on articulating problem statements, quantifiable value propositions, and live demo execution for the final evaluation jury.</li>
                             </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Hackathon Mentorship</span>
+                                    <span class="tech-tag">Agile Sprints</span>
+                                    <span class="tech-tag">Industry 5.0</span>
+                                    <span class="tech-tag">Human-AI Systems</span>
+                                    <span class="tech-tag">MVP Architecture</span>
+                                </div>
+                                <span class="impact-chip" style="color: var(--accent-cyan);"><i class="fas fa-trophy"></i> National Innovation Mentorship</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Student Community Associate & Admin</h3>
-                                    <h4>The Smart Owl Academy (SOWL Academy)</h4>
+                    <!-- Role 3: Rooman Technologies -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Operations Project Manager</h3>
+                                    <div class="roadmap-company">Rooman Technologies</div>
                                 </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> May 2023 – August 2024</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bengaluru</span>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill completed">Completed</span>
+                                    <span><i class="fas fa-calendar-alt"></i> April 2025 – April 2026</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
                                 </div>
                             </div>
-                            <ul class="timeline-details">
-                                <li>Developed and implemented internal training initiatives that improved onboarding efficiency, team coordination, and operational performance.</li>
-                                <li>Managed administrative operations including asset management, vendor coordination, expense tracking, and CRM workflows, contributing to a 20% reduction in operational costs.</li>
-                                <li>Generated operational and student performance reports to support data-driven decision-making, workflow tracking, and academic coordination.</li>
-                                <li>Coordinated career reboot and stakeholder engagement initiatives while supporting participant communication, event operations, and brand alignment activities.</li>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Large-Scale Program Leadership:</strong> Led end-to-end execution of large-scale government-funded workforce development programs across multiple regional locations, managing operations impacting <strong>4,500+ participants</strong>.</li>
+                                <li><strong>Full Lifecycle PMO Governance:</strong> Managed complete project lifecycle activities including planning, execution, progress tracking, reporting, compliance adherence, and operational governance across regional programs.</li>
+                                <li><strong>Lifecycle Coordination:</strong> Oversaw onboarding, lifecycle coordination, and operational management for <strong>900+ participants</strong>, ensuring seamless execution and process compliance.</li>
+                                <li><strong>Resource Scheduling & Optimization:</strong> Improved operational efficiency through workforce planning, scheduling optimization, stakeholder coordination, and cross-functional resource allocation.</li>
+                                <li><strong>Internal Audits & Reviews:</strong> Conducted internal audits, operational reviews, and team training initiatives to strengthen compliance standards, reporting accuracy, and process consistency.</li>
+                                <li><strong>CRM / ERP Dashboard Engineering:</strong> Streamlined reporting, documentation, and workflow tracking using CRM, ERP systems, and advanced Excel-based operational dashboards while resolving operational escalations.</li>
+                                <li><strong>Corporate Sponsor Governance:</strong> Supported successful execution of corporate-sponsored programs through cross-functional coordination and compliance management.</li>
                             </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">ERP / CRM</span>
+                                    <span class="tech-tag">Skill India Portal</span>
+                                    <span class="tech-tag">Advanced Excel</span>
+                                    <span class="tech-tag">Vendor Steering</span>
+                                    <span class="tech-tag">Lifecycle PM</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-users"></i> 4,500+ Participants Managed</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Community Management Intern</h3>
-                                    <h4>The Smart Owl Academy (SOWL Academy)</h4>
+                    <!-- Role 3: The Smart Owl Academy (Coordinator) -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Operations & Customer Journey Coordinator / Consultant</h3>
+                                    <div class="roadmap-company">The Smart Owl Academy (SOWL Academy)</div>
                                 </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> December 2022 – May 2023</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> Bengaluru</span>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill completed">Completed</span>
+                                    <span><i class="fas fa-calendar-alt"></i> August 2024 – April 2025</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
                                 </div>
                             </div>
-                            <ul class="timeline-details">
-                                <li>Managed learner communication and engagement across platforms, ensuring timely query resolution and consistent participant support.</li>
-                                <li>Conducted market research and supported structured engagement initiatives, operational planning, and coordination activities to improve audience interaction.</li>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Workflow & Journey Coordination:</strong> Coordinated end-to-end operational workflows, stakeholder communication, and customer journey activities to support seamless execution of programs and organizational initiatives.</li>
+                                <li><strong>Administrative & Procurement Operations:</strong> Oversaw administrative operations including vendor management, procurement coordination, and facility operations using ERP and CRM platforms.</li>
+                                <li><strong>Performance Data Analytics:</strong> Analyzed operational and performance data to generate actionable insights, streamline reporting processes, and support data-driven decision-making.</li>
+                                <li><strong>Cross-Functional Collaboration:</strong> Collaborated cross-functionally with academic, operational, and administrative teams to improve workflow efficiency, execution consistency, and participant experience.</li>
                             </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Process Mapping</span>
+                                    <span class="tech-tag">Customer Journey</span>
+                                    <span class="tech-tag">Vendor Management</span>
+                                    <span class="tech-tag">ERP Workflows</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-tachometer-alt"></i> Scaled Program Operations</span>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="timeline-item" data-aos="fade-up">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <div class="timeline-header">
-                                <div class="timeline-title">
-                                    <h3>Human Resources Intern</h3>
-                                    <h4>Growupp</h4>
+                    <!-- Role 4: The Smart Owl Academy (Associate & Admin) -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Student Community Associate & Admin</h3>
+                                    <div class="roadmap-company">The Smart Owl Academy (SOWL Academy)</div>
                                 </div>
-                                <div class="timeline-meta">
-                                    <span class="timeline-date"><i class="fas fa-calendar"></i> November 2022 – December 2022</span>
-                                    <span class="timeline-location"><i class="fas fa-map-marker-alt"></i> India</span>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill completed">Completed</span>
+                                    <span><i class="fas fa-calendar-alt"></i> May 2023 – August 2024</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
                                 </div>
                             </div>
-                            <ul class="timeline-details">
-                                <li>Supported resource acquisition operations, including candidate pipeline coordination, screening documentation, and onboarding logistics.</li>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Internal Onboarding Systems:</strong> Developed and implemented internal training initiatives that improved onboarding efficiency, team coordination, and operational performance.</li>
+                                <li><strong>Cost Reduction Engineering:</strong> Managed administrative operations including asset management, vendor coordination, expense tracking, and CRM workflows, directly contributing to a <strong>20% reduction in operational costs</strong>.</li>
+                                <li><strong>Operational Reporting:</strong> Generated operational and student performance reports to support data-driven decision-making, workflow tracking, and academic coordination.</li>
+                                <li><strong>Career Reboot Initiatives:</strong> Coordinated career reboot and stakeholder engagement initiatives while supporting participant communication, event operations, and brand alignment activities.</li>
                             </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Asset Management</span>
+                                    <span class="tech-tag">Expense Optimization</span>
+                                    <span class="tech-tag">CRM Workflows</span>
+                                    <span class="tech-tag">Training SOPs</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-chart-line"></i> -20% Operational Spend</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Role 5: Community Management Intern -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Community Management Intern</h3>
+                                    <div class="roadmap-company">The Smart Owl Academy (SOWL Academy)</div>
+                                </div>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill completed">Completed</span>
+                                    <span><i class="fas fa-calendar-alt"></i> December 2022 – May 2023</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
+                                </div>
+                            </div>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Learner Communication:</strong> Managed learner communication and engagement across platforms, ensuring timely query resolution and consistent participant support.</li>
+                                <li><strong>Market Research & Coordination:</strong> Conducted market research and supported structured engagement initiatives, operational planning, and coordination activities to improve audience interaction.</li>
+                            </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Stakeholder Support</span>
+                                    <span class="tech-tag">Event Operations</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-comments"></i> Responsive Service Delivery</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Role 6: HR Intern -->
+                    <div class="roadmap-item" data-aos="fade-up">
+                        <div class="roadmap-node"></div>
+                        <div class="roadmap-card">
+                            <div class="roadmap-header">
+                                <div>
+                                    <h3 class="roadmap-role-title">Human Resources Intern</h3>
+                                    <div class="roadmap-company">Growupp</div>
+                                </div>
+                                <div class="roadmap-meta">
+                                    <span class="roadmap-status-pill completed">Completed</span>
+                                    <span><i class="fas fa-calendar-alt"></i> November 2022 – December 2022</span>
+                                    <span><i class="fas fa-map-marker-alt"></i> India</span>
+                                </div>
+                            </div>
+                            <ul class="roadmap-deliverables">
+                                <li><strong>Talent Pipeline Logistics:</strong> Supported resource acquisition operations, including candidate pipeline coordination, screening documentation, and onboarding logistics.</li>
+                            </ul>
+                            <div class="roadmap-footer">
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Resource Acquisition</span>
+                                    <span class="tech-tag">Screening Logistics</span>
+                                </div>
+                                <span class="impact-chip"><i class="fas fa-user-plus"></i> Candidate Onboarding</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="certifications" id="certifications">
-            <div class="container">
-                <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Certifications</h2>
-                    <p class="section-subtitle">Continuous professional development through recognized PMO frameworks and operational certifications</p>
-                </div>
-                <div class="certifications-grid" id="certificationsGrid">
-                </div>
-            </div>
-        </section>
-
+        <!-- PMO & Operations Capability Matrix (Skills & Tools) -->
         <section class="skills" id="skills">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Skills & Tools</h2>
-                    <p class="section-subtitle">A comprehensive capability matrix spanning PMO frameworks, daily operations, compliance tracking, and analytical execution</p>
+                    <span class="section-pretitle"><i class="fas fa-cubes"></i> Core Competencies & Architecture</span>
+                    <h2 class="section-title">Capability & Tooling Matrix</h2>
+                    <p class="section-subtitle">A multi-disciplinary skill ecosystem structured around PMO governance, operational systems, and analytical execution.</p>
                 </div>
 
-                <h3 style="text-align:center; font-size: clamp(1.4rem, 3vw, 1.8rem); color: var(--primary-color); margin-bottom: 2rem;" data-aos="fade-up">Tech Stack & Tools</h3>
-                <div class="tools-grid" data-aos="fade-up" data-aos-delay="100" style="margin-bottom: 4rem;">
-                    <div class="tool-item"><i class="fas fa-file-excel"></i><span>Advanced Excel</span></div>
-                    <div class="tool-item"><i class="fab fa-google"></i><span>Google Workspace</span></div>
-                    <div class="tool-item"><i class="fas fa-cogs"></i><span>Zoho</span></div>
-                    <div class="tool-item"><i class="fas fa-cubes"></i><span>Odoo</span></div>
-                    <div class="tool-item"><i class="fas fa-bullseye"></i><span>Meritto (CRM)</span></div>
-                    <div class="tool-item"><i class="fas fa-shield-alt"></i><span>Skill India Portal</span></div>
-                    <div class="tool-item"><i class="fas fa-chart-bar"></i><span>MIS Reporting</span></div>
+                <div class="skills-ecosystem">
+                    <!-- Pillar 1: Program Management & PMO -->
+                    <div class="skill-pillar-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="pillar-header">
+                            <div class="pillar-icon"><i class="fas fa-project-diagram"></i></div>
+                            <h3 class="pillar-title">Program & PMO Governance</h3>
+                        </div>
+                        <div class="capability-list">
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Project Lifecycle Management (Initiation to Closure)</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Agile & Scrum Methodologies (Sprint Cycles, Backlogs)</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Program Execution & Delivery Governance</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Risk Register & Issue Mitigation Protocols</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Cross-Functional Steering & Alignment</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Quality Audits & Regulatory Compliance Checks</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Hackathon Mentorship & High-Velocity Team Coaching</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 2: Operations & Scale -->
+                    <div class="skill-pillar-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="pillar-header">
+                            <div class="pillar-icon"><i class="fas fa-cogs"></i></div>
+                            <h3 class="pillar-title">Operations & Systems Scale</h3>
+                        </div>
+                        <div class="capability-list">
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Operational Planning & Capacity Scaling</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> End-to-End Workflow Optimization</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Standard Operating Procedure (SOP) Architecture</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Resource Allocation & Levelling Strategies</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Vendor Steering & Procurement Coordination</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Participant Lifecycle & Onboarding Workflows</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pillar 3: MIS & Analytics -->
+                    <div class="skill-pillar-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="pillar-header">
+                            <div class="pillar-icon"><i class="fas fa-chart-line"></i></div>
+                            <h3 class="pillar-title">Data Telemetry & MIS Architecture</h3>
+                        </div>
+                        <div class="capability-list">
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Centralized MIS Operational Reporting</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Advanced Excel Modeling & Data Automation</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> CRM & ERP System Workflows (Odoo, Zoho)</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Process Mapping & Bottleneck Elimination</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Escalation Resolution & Incident Management</span>
+                            </div>
+                            <div class="capability-item">
+                                <span><i class="fas fa-check-circle"></i> Institutional & Government Portal Governance</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <h3 style="text-align:center; font-size: clamp(1.4rem, 3vw, 1.8rem); color: var(--primary-color); margin-bottom: 2rem;" data-aos="fade-up">Core Expertise</h3>
-
-                <div class="skills-grid">
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                        <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
-                        <h3>Program Management</h3>
-                        <ul>
-                            <li>Project Lifecycle Management</li>
-                            <li>Agile & Scrum Methodologies</li>
-                            <li>Program Execution Strategy</li>
-                            <li>Risk & Compliance Management</li>
-                            <li>Cross-Functional Coordination</li>
-                            <li>Performance Tracking & Audits</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                        <div class="skill-icon"><i class="fas fa-cogs"></i></div>
-                        <h3>Operations & Business Management</h3>
-                        <ul>
-                            <li>Operational Planning & Scale</li>
-                            <li>Workflow Optimization</li>
-                            <li>Process Improvement</li>
-                            <li>Resource Allocation Strategies</li>
-                            <li>Vendor & Administrative Management</li>
-                            <li>Documentation & MIS Reporting</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                        <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
-                        <h3>Strategic & Analytical Skills</h3>
-                        <ul>
-                            <li>Business Analysis</li>
-                            <li>Operational Strategy</li>
-                            <li>Data-Driven Decision-Making</li>
-                            <li>Strategic Planning</li>
-                            <li>Process Mapping</li>
-                            <li>Operational Performance Analysis</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
-                        <div class="skill-icon"><i class="fas fa-users-cog"></i></div>
-                        <h3>Stakeholder Operations</h3>
-                        <ul>
-                            <li>Stakeholder Management</li>
-                            <li>Participant Lifecycle Coordination</li>
-                            <li>Cross-Team Communication</li>
-                            <li>Operational Escalation Resolution</li>
-                            <li>Onboarding Workflows</li>
-                            <li>Institutional Alignments</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
-                        <div class="skill-icon"><i class="fas fa-sitemap"></i></div>
-                        <h3>Systems & Architecture</h3>
-                        <ul>
-                            <li>CRM & ERP Integration Workflows</li>
-                            <li>Workflow Tracking Systems</li>
-                            <li>Operational Dashboard Creation</li>
-                            <li>Data Infrastructure Management</li>
-                            <li>Process Automation Protocols</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
-                        <div class="skill-icon"><i class="fas fa-star"></i></div>
-                        <h3>Operational Capabilities</h3>
-                        <ul>
-                            <li>Delivery Governance</li>
-                            <li>Structured Execution</li>
-                            <li>Scalable Process Architecture</li>
-                            <li>Compliance Auditing</li>
-                            <li>Operational Efficiency Realization</li>
-                            <li>Strategic Alignment Integration</li>
-                        </ul>
+                <!-- Tools Command Strip -->
+                <div class="tools-command-strip" data-aos="fade-up">
+                    <span class="strip-label"><i class="fas fa-terminal"></i> Operational Tech Stack & Tooling Ecosystem</span>
+                    <div class="tools-icon-grid">
+                        <div class="tool-chip">
+                            <i class="fas fa-file-excel"></i>
+                            <span>Advanced Excel</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fab fa-google"></i>
+                            <span>Google Workspace</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Meritto (CRM)</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fas fa-cubes"></i>
+                            <span>Odoo (ERP)</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fas fa-cogs"></i>
+                            <span>Zoho Platform</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Skill India Portal</span>
+                        </div>
+                        <div class="tool-chip">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>MIS Dashboards</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Certifications & Credentials Vault -->
+        <section class="certifications" id="certifications">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-pretitle"><i class="fas fa-award"></i> Governance Standards & Verifications</span>
+                    <h2 class="section-title">Certifications & Credentials</h2>
+                    <p class="section-subtitle">Recognized professional specializations from Google, IBM, Università Bocconi, and University of London.</p>
+                </div>
+
+                <!-- Certification Filter Tabs -->
+                <div class="cert-filters" data-aos="fade-up">
+                    <button class="cert-filter-btn active" data-filter="all">All Credentials</button>
+                    <button class="cert-filter-btn" data-filter="specializations">Specializations</button>
+                    <button class="cert-filter-btn" data-filter="pm">Project Management</button>
+                    <button class="cert-filter-btn" data-filter="strategy">Business & Strategy</button>
+                </div>
+
+                <!-- Dynamically Populated by script.js -->
+                <div class="certifications-grid" id="certificationsGrid"></div>
+            </div>
+        </section>
+
+        <!-- Education & Academic Foundation -->
         <section class="education" id="education">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Education</h2>
-                    <p class="section-subtitle">Academic foundation underpinning analytical frameworks and business administration strategies</p>
+                    <span class="section-pretitle"><i class="fas fa-graduation-cap"></i> Academic Foundation</span>
+                    <h2 class="section-title">Education & Systems Thinking</h2>
+                    <p class="section-subtitle">Integrating commercial business administration with the empirical rigor of biotechnology research.</p>
                 </div>
 
                 <div class="education-grid">
-                    <div class="education-card current" data-aos="fade-up" data-aos-delay="100">
-                        <div class="education-header">
-                            <div class="education-icon">
-                                <img src="assets/images/Jain University logo_1761288554011.png" alt="Jain University Logo" class="education-logo" loading="lazy" decoding="async" width="60" height="60">
+                    <!-- BBA -->
+                    <div class="edu-card current" data-aos="fade-up" data-aos-delay="100">
+                        <div class="edu-header">
+                            <div class="edu-logo-wrap">
+                                <img src="assets/images/Jain University logo_1761288554011.png" alt="Jain University Logo" class="edu-logo" loading="lazy" width="48" height="48">
                             </div>
-                            <div class="education-badge">Current</div>
+                            <span class="edu-badge"><i class="fas fa-circle-notch fa-spin"></i> Active Studies</span>
                         </div>
-                        <h3>Bachelor's in Business Administration (BBA)</h3>
-                        <h4>Jain (Deemed-to-be University)</h4>
-                        <p class="education-field">Engineering and Project Management</p>
-                        <p class="education-date"><i class="fas fa-calendar"></i> 2024 – 2027</p>
-                        <p class="education-location"><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</p>
-                        <p class="education-description">Advancing strategic business administration competencies to supplement executive-level practical experience in PMO governance and delivery operations.</p>
+                        <h3 class="edu-title">Bachelor of Business Administration (BBA)</h3>
+                        <div class="edu-inst">Jain (Deemed-to-be University)</div>
+                        <div class="edu-field">Specialization: Engineering & Project Management</div>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar"></i> 2024 – 2027</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
+                        </div>
+                        <p class="edu-desc">
+                            Advancing strategic business administration competencies to supplement executive-level practical experience in PMO governance, financial modeling, and operational delivery scaling.
+                        </p>
                     </div>
 
-                    <div class="education-card" data-aos="fade-up" data-aos-delay="200">
-                        <div class="education-header">
-                            <div class="education-icon">
-                                <img src="assets/images/Jain University logo_1761288554011.png" alt="Jain University Logo" class="education-logo" loading="lazy" decoding="async" width="60" height="60">
+                    <!-- BSc Biotechnology -->
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="edu-header">
+                            <div class="edu-logo-wrap">
+                                <img src="assets/images/Jain University logo_1761288554011.png" alt="Jain University Logo" class="edu-logo" loading="lazy" width="48" height="48">
                             </div>
+                            <span class="edu-badge" style="border-color: var(--border-medium); color: var(--text-muted); background: var(--bg-surface);">Graduated</span>
                         </div>
-                        <h3>Bachelor's in Biotechnology</h3>
-                        <h4>Jain (Deemed-to-be University)</h4>
-                        <p class="education-field">Biotechnology, Biochemistry and Genetics</p>
-                        <p class="education-date"><i class="fas fa-calendar"></i> 2019 – 2022</p>
-                        <p class="education-location"><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</p>
-                        <p class="education-description">Secured a robust scientific foundation that cultivated rigorous analytical thinking, systemic research methodologies, and process-oriented problem solving.</p>
+                        <h3 class="edu-title">Bachelor of Science in Biotechnology</h3>
+                        <div class="edu-inst">Jain (Deemed-to-be University)</div>
+                        <div class="edu-field">Biotechnology, Biochemistry & Genetics</div>
+                        <div class="edu-meta">
+                            <span><i class="fas fa-calendar"></i> 2019 – 2022</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Bengaluru, Karnataka</span>
+                        </div>
+                        <p class="edu-desc">
+                            Secured a robust scientific foundation that cultivated rigorous empirical thinking, systemic experimental workflows, and process-oriented analytical problem solving.
+                        </p>
                     </div>
                 </div>
 
-                <div class="languages" data-aos="fade-up">
-                    <h3>Language Proficiency</h3>
+                <!-- Languages Matrix -->
+                <div class="language-section" data-aos="fade-up">
+                    <h3 class="language-title"><i class="fas fa-globe"></i> Language Capabilities</h3>
                     <div class="language-grid">
                         <div class="language-item">
-                            <div class="language-name">Telugu</div>
-                            <div class="language-level">Native or Bilingual</div>
-                            <div class="language-bar"><div class="language-progress" style="width: 100%"></div></div>
+                            <div class="language-info">
+                                <span>Telugu</span>
+                                <span class="language-level">Native / Bilingual</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
                         </div>
                         <div class="language-item">
-                            <div class="language-name">English</div>
-                            <div class="language-level">Full Professional</div>
-                            <div class="language-bar"><div class="language-progress" style="width: 90%"></div></div>
+                            <div class="language-info">
+                                <span>English</span>
+                                <span class="language-level">Full Professional</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 95%;"></div>
+                            </div>
                         </div>
                         <div class="language-item">
-                            <div class="language-name">Hindi</div>
-                            <div class="language-level">Limited Working</div>
-                            <div class="language-bar"><div class="language-progress" style="width: 60%"></div></div>
+                            <div class="language-info">
+                                <span>Hindi</span>
+                                <span class="language-level">Working Proficiency</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 65%;"></div>
+                            </div>
                         </div>
                         <div class="language-item">
-                            <div class="language-name">Kannada</div>
-                            <div class="language-level">Limited Working</div>
-                            <div class="language-bar"><div class="language-progress" style="width: 60%"></div></div>
+                            <div class="language-info">
+                                <span>Kannada</span>
+                                <span class="language-level">Working Proficiency</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 65%;"></div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Executive Contact & Consultation Terminal -->
         <section class="contact" id="contact">
             <div class="container">
                 <div class="section-header" data-aos="fade-up">
-                    <h2 class="section-title">Get In Touch</h2>
-                    <p class="section-subtitle">Seeking a seasoned professional to drive operational execution or govern your next strategic initiative? Let's talk.</p>
+                    <span class="section-pretitle"><i class="fas fa-terminal"></i> Consultation & Engagement Terminal</span>
+                    <h2 class="section-title">Initiate An Operational Briefing</h2>
+                    <p class="section-subtitle">Seeking a seasoned leader to architect your operational workflows, govern a PMO initiative, or scale a program cohort? Let's connect.</p>
                 </div>
 
                 <div class="contact-grid">
-                    <div class="contact-form-container" id="form-container" data-aos="fade-right">
+                    <!-- Form Terminal -->
+                    <div class="terminal-card" data-aos="fade-right">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="terminal-dot red"></span>
+                                <span class="terminal-dot yellow"></span>
+                                <span class="terminal-dot green"></span>
+                            </div>
+                            <span>TRANSMISSION // ENCRYPTED INQUIRY FORM</span>
+                        </div>
+
+                        <!-- Inquiry Quick Tags -->
+                        <div class="inquiry-pills" id="inquiryPills">
+                            <span class="inquiry-pill active" data-topic="PMO & Program Delivery">PMO & Program Delivery</span>
+                            <span class="inquiry-pill" data-topic="Operations Leadership">Operations Leadership</span>
+                            <span class="inquiry-pill" data-topic="Compliance & Audits">Compliance & Audits</span>
+                            <span class="inquiry-pill" data-topic="Strategic Consultation">General Discussion</span>
+                        </div>
+
                         <form action="https://formspree.io/f/mzdjrllw" method="POST" class="contact-form" id="contact-form">
+                            <input type="hidden" name="inquiry_type" id="inquiryTypeInput" value="PMO & Program Delivery">
+
                             <div class="form-group">
-                                <label for="name">Name</label>
-                                <input type="text" id="name" name="name" required placeholder="Your Name" autocomplete="name">
+                                <label for="name" class="form-label">Name / Title</label>
+                                <input type="text" id="name" name="name" class="form-control" required placeholder="e.g. Jane Doe, VP Operations" autocomplete="name">
                             </div>
+
                             <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" required placeholder="Your Email" autocomplete="email">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" name="email" class="form-control" required placeholder="jane.doe@organization.com" autocomplete="email">
                             </div>
+
                             <div class="form-group">
-                                <label for="message">Message</label>
-                                <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                                <label for="message" class="form-label">Project Scope / Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required placeholder="Outline your program scope, operational constraints, or consultation requirements..."></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Transmit Message
+                            </button>
                         </form>
-                        <!-- Hidden Success Message -->
+
                         <div id="form-success-msg" class="form-success-message" style="display: none;">
                             <i class="fas fa-check-circle"></i>
-                            <h3>Message Sent!</h3>
-                            <p>Thank you for reaching out. I have received your message and will get back to you shortly.</p>
+                            <h3>Transmission Received</h3>
+                            <p>Thank you for reaching out. I have received your operational briefing request and will respond within 24 hours.</p>
                         </div>
                     </div>
 
-                    <div class="contact-info-column" data-aos="fade-left">
-                        <div class="contact-card">
-                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-                            <h3>Email</h3>
-                            <a href="mailto:bnikhilesh272@gmail.com">bnikhilesh272@gmail.com</a>
+                    <!-- Direct Connect Column -->
+                    <div class="contact-info-panel" data-aos="fade-left">
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Direct Transmission</h4>
+                                <a href="mailto:bnikhilesh272@gmail.com">bnikhilesh272@gmail.com</a>
+                            </div>
                         </div>
-                        <div class="contact-card">
-                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
-                            <h3>Phone</h3>
-                            <a href="tel:+917780752244">+91 77807 52244</a>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Voice Line</h4>
+                                <a href="tel:+917780752244">+91 77807 52244</a>
+                            </div>
                         </div>
-                        <div class="contact-card">
-                            <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
-                            <h3>LinkedIn</h3>
-                            <a href="https://www.linkedin.com/in/snb272" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">/in/snb272</a>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div class="contact-info-text">
+                                <h4>Professional Network</h4>
+                                <a href="https://www.linkedin.com/in/snb272" target="_blank" rel="noopener noreferrer">linkedin.com/in/snb272</a>
+                            </div>
+                        </div>
+
+                        <!-- Resume Download Card -->
+                        <div class="dossier-download-card">
+                            <h3><i class="fas fa-file-invoice"></i> Executive Dossier (Resume PDF)</h3>
+                            <p>Complete record of program governance, quantified delivery outcomes, certifications, and operational qualifications.</p>
+                            <a href="assets/Sri_Nikhilesh_Borra_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+                                <i class="fas fa-download"></i> Download Full Resume
+                            </a>
                         </div>
                     </div>
-                </div>
-
-                <div class="contact-resume-section" data-aos="fade-up" data-aos-delay="500">
-                    <h3>Download My Professional Resume</h3>
-                    <p>Review a comprehensive breakdown of my operational governance experience and strategic qualifications.</p>
-                    <a href="assets/Sri_Nikhilesh_Borra_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="fas fa-download"></i> Download Resume (PDF)
-                    </a>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- Executive Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2026 Sri Nikhilesh Borra. Built with caffeine, structured workflows, and zero operational delays.</p>
+                <div class="footer-meta">
+                    <span>&copy; 2026 Sri Nikhilesh Borra.</span>
+                    <span>//</span>
+                    <span>PMO Governance & Operations Architecture.</span>
+                </div>
                 <div class="social-links">
-                    <a href="https://www.linkedin.com/in/snb272" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
-                        <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/snb272" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                        <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="mailto:bnikhilesh272@gmail.com" aria-label="Send Email">
+                    <a href="mailto:bnikhilesh272@gmail.com" class="social-link" aria-label="Send Direct Email">
                         <i class="fas fa-envelope"></i>
                     </a>
-                    <a href="tel:+917780752244" aria-label="Phone">
+                    <a href="tel:+917780752244" class="social-link" aria-label="Direct Phone Line">
                         <i class="fas fa-phone"></i>
                     </a>
                 </div>
@@ -818,7 +1196,14 @@
         </div>
     </footer>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
-    <script type="module" src="assets/js/script.js"></script>
+    <!-- Back to top floating button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to Top" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Script Loading -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/certifications-data.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>

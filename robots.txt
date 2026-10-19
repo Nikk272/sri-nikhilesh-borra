@@ -1,3 +1,40 @@
+# Robots.txt for Sri Nikhilesh Borra Portfolio
+# https://nikk272.github.io/sri-nikhilesh-borra/
+
 User-agent: *
 Allow: /
+
+# Explicitly allow AI Search & LLM Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Sitemap & LLM context
 Sitemap: https://nikk272.github.io/sri-nikhilesh-borra/sitemap.xml
+# LLM Context: https://nikk272.github.io/sri-nikhilesh-borra/llms.txt
