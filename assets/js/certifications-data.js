@@ -1,4 +1,4 @@
-export const certificationsData = {
+const certificationsData = {
     specializations: [
         {
             name: "Google Project Management",
@@ -412,3 +412,10 @@ export const certificationsData = {
         }
     ]
 };
+
+if (typeof window !== 'undefined') {
+    window.certificationsData = certificationsData;
+}
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { certificationsData };
+}
