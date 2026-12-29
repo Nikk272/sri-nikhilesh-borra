@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 - Page Out of Scope | Sri Nikhilesh Borra</title>
-    
+    <meta name="theme-color" content="#f8fafc">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('snb_theme') || 'light';
+                document.documentElement.setAttribute('data-theme', saved);
+            } catch (e) {}
+        })();
+    </script>
+
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Fonts -->
@@ -14,29 +24,28 @@
 
     <style>
         body {
-            font-family: 'Inter', -apple-system, sans-serif;
-            overflow: hidden;
+            font-family: var(--font-body);
         }
-        
+
         .error-section {
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
             position: relative;
-            background: linear-gradient(135deg, #0b0f19 0%, #111a2c 50%, #0b0f19 100%);
+            background: var(--bg-primary);
             text-align: center;
             padding: 2rem;
-            color: #f8fafc;
+            color: var(--text-primary);
         }
 
         .error-section::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background: 
-                radial-gradient(circle at 20% 50%, rgba(14, 165, 233, 0.12) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 50%);
+            inset: 0;
+            background:
+                radial-gradient(circle at 20% 50%, var(--accent-cyan-glow) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, var(--accent-emerald-glow) 0%, transparent 50%);
             z-index: 0;
         }
 
@@ -44,56 +53,52 @@
             position: relative;
             z-index: 1;
             max-width: 600px;
-            animation: fadeIn 0.8s ease-in-out;
+            animation: fadeIn 0.6s ease-in-out;
             padding: 3rem;
-            background: rgba(17, 26, 44, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
             backdrop-filter: blur(16px);
         }
 
-        .error-icon {
-            font-size: 3.5rem;
-            color: #0ea5e9;
-            margin-bottom: 1.5rem;
-        }
-
         .error-code {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.9rem;
-            letter-spacing: 0.15em;
-            color: #0ea5e9;
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+            letter-spacing: 0.12em;
+            color: var(--accent-cyan);
             text-transform: uppercase;
             margin-bottom: 0.5rem;
             display: inline-block;
             padding: 4px 12px;
-            background: rgba(14, 165, 233, 0.1);
-            border: 1px solid rgba(14, 165, 233, 0.25);
-            border-radius: 999px;
+            background: var(--accent-cyan-glow);
+            border: 1px solid var(--border-accent);
+            border-radius: var(--radius-full);
         }
 
         .error-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: var(--font-heading);
             font-size: 4.5rem;
             font-weight: 800;
             line-height: 1;
             margin: 0.75rem 0;
-            background: linear-gradient(135deg, #f8fafc 0%, #94a3b8 100%);
+            background: var(--grad-primary);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
 
         .error-subtitle {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: var(--font-heading);
             font-size: 1.5rem;
-            color: #f8fafc;
+            color: var(--text-primary);
             font-weight: 700;
             margin-bottom: 1rem;
         }
 
         .error-text {
             font-size: 1rem;
-            color: #94a3b8;
+            color: var(--text-secondary);
             margin-bottom: 2rem;
             line-height: 1.6;
         }
@@ -105,9 +110,19 @@
             flex-wrap: wrap;
         }
 
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
+        @media (max-width: 480px) {
+            .error-content {
+                padding: 2rem 1.25rem;
+            }
+
+            .error-title {
+                font-size: 3.5rem;
+            }
+
+            .error-buttons .btn {
+                width: 100%;
+                justify-content: center;
+            }
         }
     </style>
 </head>
@@ -115,7 +130,7 @@
 
     <main class="error-section">
         <div class="error-content">
-            <span class="error-code">STATUS // 404 EXECUTION HALTED</span>
+            <span class="error-code">ERROR 404 • PAGE NOT FOUND</span>
             
             <h1 class="error-title">404</h1>
             <h2 class="error-subtitle">Page Out of Operational Scope</h2>
