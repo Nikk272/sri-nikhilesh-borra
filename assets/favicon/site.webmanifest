@@ -1,12 +1,12 @@
 {
-  "name": "Sri Nikhilesh Borra | Project Manager Portfolio",
+  "name": "Sri Nikhilesh Borra | Program & Operations Management Portfolio",
   "short_name": "SNB Portfolio",
   "start_url": "/sri-nikhilesh-borra/",
   "scope": "/sri-nikhilesh-borra/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#6366f1",
-  "background_color": "#6366f1",
+  "theme_color": "#f8fafc",
+  "background_color": "#f8fafc",
 
   "icons": [
     {
