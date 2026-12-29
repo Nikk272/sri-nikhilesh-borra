@@ -50,14 +50,14 @@ function initThemeEngine() {
     const themeIcon = document.getElementById('themeIcon');
     const root = document.documentElement;
 
-    // Check saved preference or default to dark
-    const savedTheme = localStorage.getItem('snb_theme') || 'dark';
+    // Check saved preference or default to light
+    const savedTheme = localStorage.getItem('snb_theme') || 'light';
     root.setAttribute('data-theme', savedTheme);
     updateThemeIcon(savedTheme);
 
     if (themeToggle) {
         themeToggle.addEventListener('click', () => {
-            const currentTheme = root.getAttribute('data-theme') || 'dark';
+            const currentTheme = root.getAttribute('data-theme') || 'light';
             const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
 
             root.setAttribute('data-theme', nextTheme);
@@ -67,13 +67,25 @@ function initThemeEngine() {
     }
 
     function updateThemeIcon(theme) {
+        const themeColorMeta = document.querySelector('meta[name="theme-color"]');
+        if (themeColorMeta) {
+            themeColorMeta.setAttribute('content', theme === 'dark' ? '#070a11' : '#f8fafc');
+        }
         if (!themeIcon) return;
         if (theme === 'dark') {
             themeIcon.className = 'fas fa-sun';
-            themeIcon.setAttribute('title', 'Switch to Light Corporate Mode');
+            themeIcon.setAttribute('title', 'Switch to Light Mode');
+            if (themeToggle) {
+                themeToggle.setAttribute('title', 'Switch to Light Mode');
+                themeToggle.setAttribute('aria-label', 'Switch to Light Mode');
+            }
         } else {
             themeIcon.className = 'fas fa-moon';
-            themeIcon.setAttribute('title', 'Switch to Executive Dark Mode');
+            themeIcon.setAttribute('title', 'Switch to Dark Mode');
+            if (themeToggle) {
+                themeToggle.setAttribute('title', 'Switch to Dark Mode');
+                themeToggle.setAttribute('aria-label', 'Switch to Dark Mode');
+            }
         }
     }
 }
@@ -83,18 +95,22 @@ function initThemeEngine() {
    =================================================================== */
 function initRoleRotator() {
     const rotatingTexts = [
+        'Program & Operations Management',
         'Assistant Manager - Operations @ Edubridge',
         'Google-Certified Project Manager',
         'IBM IT Scrum Master Certified',
         'HackFinX 2026 Hackathon Mentor',
-        'Scaling Delivery for 6,000+ Participants',
-        'Architecting Zero-Defect Governance Workflows',
-        'Bridging High-Level Strategy & Flawless Execution'
+        'Scaling Delivery for 9,000+ Participants',
+        'Building Reliable Governance Workflows',
+        'Connecting Strategy to Daily Execution'
     ];
 
     let currentIndex = 0;
     const rotatingTextElement = document.getElementById('rotatingText');
     let textInterval = null;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReducedMotion) return;
 
     function rotateText() {
         if (!rotatingTextElement) return;
@@ -137,6 +153,15 @@ function initMobileNav() {
 
     if (!hamburger || !navMenu) return;
 
+    const closeMenu = (restoreFocus = false) => {
+        if (!navMenu.classList.contains('active')) return;
+        hamburger.classList.remove('active');
+        navMenu.classList.remove('active');
+        document.body.classList.remove('no-scroll');
+        hamburger.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) hamburger.focus();
+    };
+
     const toggleMenu = () => {
         const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
         hamburger.classList.toggle('active');
@@ -147,20 +172,24 @@ function initMobileNav() {
 
     hamburger.addEventListener('click', toggleMenu);
 
-    hamburger.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') toggleMenu();
-        if (e.key === 'Escape' && navMenu.classList.contains('active')) toggleMenu();
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+            closeMenu(true);
+        }
+    });
+
+    document.addEventListener('click', (e) => {
+        if (
+            navMenu.classList.contains('active') &&
+            !navMenu.contains(e.target) &&
+            !hamburger.contains(e.target)
+        ) {
+            closeMenu(false);
+        }
     });
 
     navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            if (navMenu.classList.contains('active')) {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-                document.body.classList.remove('no-scroll');
-                hamburger.setAttribute('aria-expanded', 'false');
-            }
-        });
+        link.addEventListener('click', () => closeMenu(false));
     });
 }
 
@@ -205,7 +234,7 @@ function initNavbarScroll() {
             });
             ticking = true;
         }
-    });
+    }, { passive: true });
 }
 
 /* ===================================================================
@@ -215,8 +244,17 @@ function initCounterObserver() {
     const counters = document.querySelectorAll('.counter');
     const statsGrid = document.querySelector('.achievements-grid');
     let counterAnimated = false;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (!statsGrid || counters.length === 0) return;
+
+    if (prefersReducedMotion) {
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-target'), 10);
+            counter.textContent = target.toLocaleString('en-US');
+        });
+        return;
+    }
 
     const counterObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -233,12 +271,12 @@ function initCounterObserver() {
                         const progress = Math.min((timestamp - startTimestamp) / duration, 1);
                         // Easing out curve
                         const easeOut = 1 - Math.pow(1 - progress, 3);
-                        counter.textContent = Math.floor(easeOut * target);
+                        counter.textContent = Math.floor(easeOut * target).toLocaleString('en-US');
 
                         if (progress < 1) {
                             window.requestAnimationFrame(step);
                         } else {
-                            counter.textContent = target;
+                            counter.textContent = target.toLocaleString('en-US');
                         }
                     };
                     window.requestAnimationFrame(step);
@@ -271,8 +309,9 @@ function initCaseStudyFilters() {
             cards.forEach(card => {
                 const category = card.getAttribute('data-category');
                 if (filterValue === 'all' || category === filterValue) {
+                    card.classList.add('aos-animate');
                     card.style.display = 'flex';
-                    card.style.animation = 'fadeIn 0.4s ease forwards';
+                    card.style.animation = 'fadeIn 0.35s ease forwards';
                 } else {
                     card.style.display = 'none';
                 }
@@ -317,7 +356,7 @@ function initCertificationsSystem() {
 
                 const specId = `spec-accordion-${index}`;
                 html += `
-                    <div class="cert-card specialization" data-aos="fade-up" data-aos-delay="${(index % 3) * 100}">
+                    <div class="cert-card specialization card-reveal">
                         <div>
                             <div class="cert-header">
                                 <div class="cert-logo-wrap">
@@ -375,7 +414,7 @@ function initCertificationsSystem() {
                 if (!isMatch) return;
 
                 html += `
-                    <div class="cert-card" data-aos="fade-up" data-aos-delay="${(index % 3) * 100}">
+                    <div class="cert-card card-reveal">
                         <div>
                             <div class="cert-header">
                                 <div class="cert-logo-wrap">
@@ -435,6 +474,13 @@ function initCertificationsSystem() {
         });
     });
 
+    // Recalculate open accordion heights on resize/rotation
+    window.addEventListener('resize', () => {
+        document.querySelectorAll('.cert-courses.active').forEach(panel => {
+            panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+        });
+    });
+
     render();
 }
 
@@ -451,8 +497,12 @@ function initContactTerminal() {
     // Quick Topic Selector Pills
     inquiryPills.forEach(pill => {
         pill.addEventListener('click', () => {
-            inquiryPills.forEach(p => p.classList.remove('active'));
+            inquiryPills.forEach(p => {
+                p.classList.remove('active');
+                p.setAttribute('aria-pressed', 'false');
+            });
             pill.classList.add('active');
+            pill.setAttribute('aria-pressed', 'true');
             const topic = pill.getAttribute('data-topic');
             if (inquiryInput) inquiryInput.value = topic;
             if (messageInput && !messageInput.value) {
@@ -461,14 +511,31 @@ function initContactTerminal() {
         });
     });
 
+    // Reset form button inside success message
+    const resetFormBtn = document.getElementById('resetFormBtn');
+    if (resetFormBtn && contactForm && successMsg) {
+        resetFormBtn.addEventListener('click', () => {
+            successMsg.style.display = 'none';
+            contactForm.style.display = '';
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            if (submitBtn) submitBtn.disabled = false;
+        });
+    }
+
     // Form Submission
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const errorMsg = document.getElementById('form-error-msg');
             const originalBtnContent = submitBtn.innerHTML;
 
-            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Transmitting...';
+            if (errorMsg) {
+                errorMsg.style.display = 'none';
+                errorMsg.innerHTML = '';
+            }
+
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
             submitBtn.disabled = true;
 
             try {
@@ -486,13 +553,12 @@ function initContactTerminal() {
                     throw new Error('Server error');
                 }
             } catch (err) {
-                submitBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Transmission Error. Try Again.';
-                submitBtn.style.background = '#ef4444';
-                setTimeout(() => {
-                    submitBtn.innerHTML = originalBtnContent;
-                    submitBtn.style.background = '';
-                    submitBtn.disabled = false;
-                }, 3500);
+                submitBtn.innerHTML = originalBtnContent;
+                submitBtn.disabled = false;
+                if (errorMsg) {
+                    errorMsg.innerHTML = '<i class="fas fa-exclamation-circle"></i> Unable to send your message right now. Please try again or email directly at <a href="mailto:bnikhilesh272@gmail.com">bnikhilesh272@gmail.com</a>.';
+                    errorMsg.style.display = 'block';
+                }
             }
         });
     }
@@ -505,18 +571,26 @@ function initBackToTop() {
     const backToTopBtn = document.getElementById('backToTop');
     if (!backToTopBtn) return;
 
+    let ticking = false;
     window.addEventListener('scroll', () => {
-        if (window.scrollY > 400) {
-            backToTopBtn.classList.add('visible');
-        } else {
-            backToTopBtn.classList.remove('visible');
+        if (!ticking) {
+            window.requestAnimationFrame(() => {
+                if (window.scrollY > 400) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+                ticking = false;
+            });
+            ticking = true;
         }
-    });
+    }, { passive: true });
 
     backToTopBtn.addEventListener('click', () => {
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollTo({
             top: 0,
-            behavior: 'smooth'
+            behavior: prefersReducedMotion ? 'auto' : 'smooth'
         });
     });
 }

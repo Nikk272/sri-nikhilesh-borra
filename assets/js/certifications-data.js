@@ -62,7 +62,7 @@ const certificationsData = {
             name: "IBM IT Scrum Master",
             provider: "IBM",
             logo: "assets/images/IBM logo_1761288554011.png",
-            date: "October 2024",
+            date: "October 2025",
             link: "https://drive.google.com/file/d/1LViV_HoWC1xdp9BJAjzpXoozhIU7INJz/view?usp=drive_link",
             courses: [
                 {
@@ -104,21 +104,21 @@ const certificationsData = {
                     name: "Working as a Scrum Master",
                     provider: "Skillup",
                     logo: "assets/images/Skillup logo_1761288554012.png",
-                    date: "October 2024",
+                    date: "October 2025",
                     link: "https://drive.google.com/file/d/185_xj6yRxfgK8fR-PT-MbVThugC4o11c/view?usp=drive_link"
                 },
                 {
                     name: "Scrum Master Capstone",
                     provider: "Skillup",
                     logo: "assets/images/Skillup logo_1761288554012.png",
-                    date: "October 2024",
+                    date: "October 2025",
                     link: "https://drive.google.com/file/d/1WQgKEDh5s0oU27e1t1eZntGIprXPPu4h/view?usp=drive_link"
                 },
                 {
                     name: "Practice Exam for Certified Scrum Master (CSM)",
                     provider: "Skillup",
                     logo: "assets/images/Skillup logo_1761288554012.png",
-                    date: "October 2024",
+                    date: "October 2025",
                     link: "https://drive.google.com/file/d/1O5xUUkWaJPik_o25UQ0NDAkNVTYihhgP/view?usp=drive_link"
                 }
             ]
@@ -270,7 +270,7 @@ const certificationsData = {
             name: "Working as a Scrum Master",
             provider: "Skillup",
             logo: "assets/images/Skillup logo_1761288554012.png",
-            date: "October 2024",
+            date: "October 2025",
             link: "https://drive.google.com/file/d/185_xj6yRxfgK8fR-PT-MbVThugC4o11c/view?usp=drive_link",
             partOf: "IBM IT Scrum Master"
         },
@@ -278,7 +278,7 @@ const certificationsData = {
             name: "Scrum Master Capstone",
             provider: "Skillup",
             logo: "assets/images/Skillup logo_1761288554012.png",
-            date: "October 2024",
+            date: "October 2025",
             link: "https://drive.google.com/file/d/1WQgKEDh5s0oU27e1t1eZntGIprXPPu4h/view?usp=drive_link",
             partOf: "IBM IT Scrum Master"
         },
@@ -286,7 +286,7 @@ const certificationsData = {
             name: "Practice Exam for Certified Scrum Master (CSM)",
             provider: "Skillup",
             logo: "assets/images/Skillup logo_1761288554012.png",
-            date: "October 2024",
+            date: "October 2025",
             link: "https://drive.google.com/file/d/1O5xUUkWaJPik_o25UQ0NDAkNVTYihhgP/view?usp=drive_link",
             partOf: "IBM IT Scrum Master"
         },
